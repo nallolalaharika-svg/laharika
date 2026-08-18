@@ -1,2 +1,3 @@
-# laharika
+# Laharika
 This is my first repository
+Author Nallola Laharika
